@@ -1,0 +1,98 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #e2dede;
+  font-family: Arial, sans-serif;
+}
+
+#container{
+  background-color: rgb(58, 55, 55);
+  height:400px;
+  width:400px;
+  box-shadow:0 0 30px rgb(77, 74, 74);
+  margin-left: 190px;
+}
+
+#heading{
+  margin-bottom: 400px;
+  margin-right:260px;
+  margin-left:-40px;
+  font-size: 45px;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+h3{
+  font-size: 18px;
+  font-style:italic;
+  margin-right:570x;
+  margin-left:-750px;
+  text-align:center;
+}
+
+#display{
+  height:50px;
+  width:350px;
+  margin:20px;
+  background-color:rgb(28, 97, 42);
+  font-weight:bold;
+  color:#f3f3f3;
+  outline: none;
+  border-radius:10px;
+}
+
+button{
+  height:50px;
+  width:390px;
+  margin-right:20px;
+  font-size:20px;
+  color:#f3f3f3;
+  font-weight: bold;
+  background-color: black;
+}
+
+#num_row1{
+  height: 20px;
+  width:300px;
+  margin-left: 60px;
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+}
+
+#num_row2{
+  height: 20px;
+  width:300px;
+  margin-left: 60px;
+  display: flex;
+  align-items: center;
+  margin-top:40px;
+}
+
+#num_row3{
+  height: 20px;
+  width:300px;
+  margin-left: 60px;
+  display: flex;
+  align-items: center;
+  margin-top:40px;
+}
+
+#num_row4{
+  height: 20px;
+  width:300px;
+  margin-left: 60px;
+  display: flex;
+  align-items: center;
+  margin-top:40px;
+}
+
+#num_row5{
+  height: 20px;
+  width:300px;
+  margin-left: 60px;
+  display: flex;
+  align-items: center;
+  margin-top:40px;
+}
